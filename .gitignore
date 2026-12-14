@@ -1,0 +1,5 @@
+﻿.venv/
+__pycache__/
+*.pyc
+03_SQL/supply_chain.db
+.streamlit/secrets.toml

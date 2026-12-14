@@ -1,0 +1,501 @@
+order_id,order_date,customer_segment,region,warehouse_id
+O0001,5/26/2025,Corporate,North,W02
+O0002,10/11/2025,Small Business,South,W03
+O0003,5/16/2025,Retail,Central,W01
+O0004,6/25/2025,Small Business,North,W02
+O0005,8/5/2025,Retail,South,W03
+O0006,11/23/2025,Retail,South,W03
+O0007,10/7/2025,Corporate,Central,W01
+O0008,7/6/2025,Corporate,Central,W01
+O0009,7/1/2025,Corporate,East,W05
+O0010,7/31/2025,Retail,Central,W01
+O0011,5/17/2025,Small Business,North,W02
+O0012,8/29/2025,Retail,North,W02
+O0013,4/9/2025,Corporate,West,W04
+O0014,9/18/2025,Small Business,West,W04
+O0015,5/16/2025,Retail,Central,W01
+O0016,7/17/2025,Retail,East,W05
+O0017,12/18/2025,Corporate,North,W02
+O0018,6/3/2025,Corporate,East,W05
+O0019,12/7/2025,Small Business,West,W04
+O0020,10/8/2025,Corporate,Central,W01
+O0021,6/14/2025,Corporate,West,W04
+O0022,5/26/2025,Small Business,East,W05
+O0023,4/26/2025,Retail,North,W02
+O0024,9/1/2025,Retail,East,W05
+O0025,9/11/2025,Retail,West,W04
+O0026,8/6/2025,Retail,North,W02
+O0027,12/8/2025,Small Business,East,W05
+O0028,8/7/2025,Corporate,East,W05
+O0029,5/13/2025,Small Business,North,W02
+O0030,8/14/2025,Small Business,Central,W01
+O0031,3/12/2025,Retail,North,W02
+O0032,8/27/2025,Retail,West,W04
+O0033,12/23/2025,Small Business,Central,W01
+O0034,10/7/2025,Retail,East,W05
+O0035,12/14/2025,Small Business,West,W04
+O0036,10/1/2025,Corporate,Central,W01
+O0037,8/8/2025,Corporate,North,W02
+O0038,4/19/2025,Corporate,West,W04
+O0039,2/11/2025,Retail,West,W04
+O0040,11/29/2025,Small Business,Central,W01
+O0041,5/7/2025,Retail,North,W02
+O0042,2/28/2025,Retail,East,W05
+O0043,2/28/2025,Corporate,North,W02
+O0044,6/9/2025,Small Business,East,W05
+O0045,2/22/2025,Small Business,South,W03
+O0046,1/22/2025,Small Business,South,W03
+O0047,9/8/2025,Corporate,Central,W01
+O0048,8/11/2025,Small Business,North,W02
+O0049,8/12/2025,Corporate,East,W05
+O0050,5/5/2025,Small Business,West,W04
+O0051,7/1/2025,Corporate,South,W03
+O0052,9/22/2025,Retail,North,W02
+O0053,5/4/2025,Small Business,West,W04
+O0054,5/5/2025,Small Business,South,W03
+O0055,10/9/2025,Corporate,South,W03
+O0056,10/2/2025,Retail,North,W02
+O0057,10/29/2025,Small Business,East,W05
+O0058,4/2/2025,Retail,South,W03
+O0059,5/30/2025,Small Business,North,W02
+O0060,6/24/2025,Retail,North,W02
+O0061,2/7/2025,Small Business,East,W05
+O0062,10/16/2025,Retail,South,W03
+O0063,11/2/2025,Retail,East,W05
+O0064,11/14/2025,Small Business,Central,W01
+O0065,11/17/2025,Corporate,North,W02
+O0066,3/30/2025,Retail,East,W05
+O0067,11/1/2025,Corporate,West,W04
+O0068,12/28/2025,Small Business,South,W03
+O0069,4/12/2025,Retail,West,W04
+O0070,2/6/2025,Retail,Central,W01
+O0071,3/5/2025,Small Business,West,W04
+O0072,8/13/2025,Small Business,Central,W01
+O0073,6/15/2025,Corporate,East,W05
+O0074,12/12/2025,Small Business,East,W05
+O0075,5/18/2025,Retail,East,W05
+O0076,5/23/2025,Small Business,North,W02
+O0077,6/14/2025,Retail,Central,W01
+O0078,10/9/2025,Corporate,Central,W01
+O0079,6/15/2025,Corporate,Central,W01
+O0080,8/25/2025,Retail,West,W04
+O0081,11/17/2025,Retail,West,W04
+O0082,8/13/2025,Retail,West,W04
+O0083,5/3/2025,Corporate,North,W02
+O0084,2/17/2025,Retail,North,W02
+O0085,12/28/2025,Corporate,South,W03
+O0086,9/18/2025,Retail,North,W02
+O0087,5/17/2025,Corporate,Central,W01
+O0088,10/3/2025,Corporate,West,W04
+O0089,12/24/2025,Small Business,North,W02
+O0090,12/28/2025,Corporate,West,W04
+O0091,10/30/2025,Retail,South,W03
+O0092,12/2/2025,Retail,North,W02
+O0093,6/18/2025,Corporate,East,W05
+O0094,11/13/2025,Retail,Central,W01
+O0095,12/27/2025,Corporate,Central,W01
+O0096,6/16/2025,Corporate,Central,W01
+O0097,10/17/2025,Retail,North,W02
+O0098,12/16/2025,Corporate,North,W02
+O0099,8/24/2025,Small Business,South,W03
+O0100,5/28/2025,Retail,East,W05
+O0101,10/28/2025,Small Business,South,W03
+O0102,2/24/2025,Corporate,North,W02
+O0103,7/22/2025,Retail,South,W03
+O0104,9/12/2025,Retail,South,W03
+O0105,12/4/2025,Small Business,North,W02
+O0106,11/27/2025,Corporate,Central,W01
+O0107,8/1/2025,Retail,North,W02
+O0108,9/14/2025,Retail,South,W03
+O0109,2/28/2025,Retail,West,W04
+O0110,12/12/2025,Small Business,West,W04
+O0111,3/5/2025,Corporate,West,W04
+O0112,12/12/2025,Corporate,North,W02
+O0113,6/17/2025,Retail,East,W05
+O0114,12/25/2025,Small Business,South,W03
+O0115,10/3/2025,Corporate,North,W02
+O0116,3/21/2025,Small Business,West,W04
+O0117,11/12/2025,Corporate,West,W04
+O0118,4/22/2025,Corporate,West,W04
+O0119,7/8/2025,Small Business,East,W05
+O0120,2/16/2025,Small Business,North,W02
+O0121,5/5/2025,Small Business,North,W02
+O0122,10/28/2025,Retail,North,W02
+O0123,3/16/2025,Small Business,North,W02
+O0124,1/8/2025,Retail,South,W03
+O0125,8/4/2025,Retail,East,W05
+O0126,7/5/2025,Small Business,East,W05
+O0127,4/24/2025,Retail,East,W05
+O0128,8/7/2025,Corporate,Central,W01
+O0129,11/16/2025,Small Business,East,W05
+O0130,11/6/2025,Retail,West,W04
+O0131,11/30/2025,Small Business,East,W05
+O0132,6/23/2025,Corporate,West,W04
+O0133,3/20/2025,Retail,West,W04
+O0134,2/17/2025,Retail,West,W04
+O0135,10/15/2025,Small Business,South,W03
+O0136,12/7/2025,Small Business,West,W04
+O0137,6/9/2025,Retail,South,W03
+O0138,2/25/2025,Small Business,South,W03
+O0139,10/15/2025,Small Business,East,W05
+O0140,12/22/2025,Retail,South,W03
+O0141,6/29/2025,Retail,Central,W01
+O0142,3/14/2025,Retail,Central,W01
+O0143,3/22/2025,Corporate,South,W03
+O0144,3/22/2025,Retail,East,W05
+O0145,12/5/2025,Corporate,West,W04
+O0146,2/26/2025,Small Business,South,W03
+O0147,1/4/2025,Corporate,North,W02
+O0148,6/17/2025,Retail,Central,W01
+O0149,9/14/2025,Small Business,East,W05
+O0150,1/10/2025,Retail,West,W04
+O0151,5/29/2025,Corporate,Central,W01
+O0152,11/13/2025,Small Business,West,W04
+O0153,10/29/2025,Small Business,West,W04
+O0154,6/23/2025,Corporate,North,W02
+O0155,9/29/2025,Retail,East,W05
+O0156,2/22/2025,Corporate,North,W02
+O0157,2/8/2025,Small Business,North,W02
+O0158,6/15/2025,Retail,South,W03
+O0159,6/30/2025,Retail,East,W05
+O0160,2/16/2025,Small Business,East,W05
+O0161,11/30/2025,Corporate,North,W02
+O0162,9/16/2025,Retail,North,W02
+O0163,9/25/2025,Retail,East,W05
+O0164,12/14/2025,Retail,East,W05
+O0165,5/26/2025,Small Business,South,W03
+O0166,3/14/2025,Corporate,South,W03
+O0167,6/18/2025,Small Business,North,W02
+O0168,8/5/2025,Corporate,East,W05
+O0169,4/3/2025,Corporate,North,W02
+O0170,9/27/2025,Small Business,Central,W01
+O0171,3/20/2025,Retail,North,W02
+O0172,7/6/2025,Corporate,North,W02
+O0173,5/3/2025,Corporate,South,W03
+O0174,8/25/2025,Corporate,South,W03
+O0175,11/25/2025,Corporate,West,W04
+O0176,3/5/2025,Retail,South,W03
+O0177,8/12/2025,Retail,Central,W01
+O0178,7/11/2025,Corporate,North,W02
+O0179,1/15/2025,Retail,South,W03
+O0180,3/13/2025,Corporate,West,W04
+O0181,1/10/2025,Retail,South,W03
+O0182,8/5/2025,Corporate,Central,W01
+O0183,8/3/2025,Corporate,East,W05
+O0184,11/2/2025,Retail,East,W05
+O0185,1/1/2025,Corporate,East,W05
+O0186,12/9/2025,Small Business,Central,W01
+O0187,1/11/2025,Corporate,West,W04
+O0188,7/11/2025,Small Business,South,W03
+O0189,6/26/2025,Small Business,North,W02
+O0190,6/20/2025,Retail,North,W02
+O0191,8/26/2025,Small Business,West,W04
+O0192,8/23/2025,Corporate,Central,W01
+O0193,6/11/2025,Small Business,South,W03
+O0194,7/2/2025,Small Business,Central,W01
+O0195,8/14/2025,Corporate,West,W04
+O0196,9/23/2025,Retail,South,W03
+O0197,2/22/2025,Corporate,Central,W01
+O0198,12/20/2025,Corporate,West,W04
+O0199,11/24/2025,Retail,Central,W01
+O0200,11/8/2025,Retail,West,W04
+O0201,7/5/2025,Small Business,West,W04
+O0202,12/14/2025,Corporate,West,W04
+O0203,7/7/2025,Corporate,West,W04
+O0204,9/23/2025,Small Business,West,W04
+O0205,12/27/2025,Retail,West,W04
+O0206,2/7/2025,Retail,West,W04
+O0207,2/3/2025,Small Business,East,W05
+O0208,12/25/2025,Corporate,North,W02
+O0209,9/10/2025,Corporate,Central,W01
+O0210,2/3/2025,Corporate,South,W03
+O0211,11/25/2025,Corporate,Central,W01
+O0212,3/8/2025,Small Business,West,W04
+O0213,9/23/2025,Corporate,North,W02
+O0214,6/27/2025,Corporate,East,W05
+O0215,11/22/2025,Corporate,East,W05
+O0216,2/17/2025,Small Business,East,W05
+O0217,11/16/2025,Corporate,East,W05
+O0218,2/11/2025,Small Business,Central,W01
+O0219,11/24/2025,Corporate,Central,W01
+O0220,6/2/2025,Retail,West,W04
+O0221,8/1/2025,Corporate,West,W04
+O0222,6/13/2025,Corporate,South,W03
+O0223,2/24/2025,Retail,South,W03
+O0224,7/16/2025,Corporate,East,W05
+O0225,10/23/2025,Retail,South,W03
+O0226,6/7/2025,Retail,West,W04
+O0227,8/23/2025,Retail,North,W02
+O0228,8/29/2025,Small Business,South,W03
+O0229,8/9/2025,Corporate,North,W02
+O0230,10/19/2025,Retail,East,W05
+O0231,10/9/2025,Small Business,South,W03
+O0232,7/21/2025,Corporate,South,W03
+O0233,9/14/2025,Retail,Central,W01
+O0234,6/20/2025,Small Business,West,W04
+O0235,3/25/2025,Small Business,West,W04
+O0236,12/29/2025,Corporate,East,W05
+O0237,6/7/2025,Small Business,Central,W01
+O0238,1/27/2025,Corporate,East,W05
+O0239,7/14/2025,Small Business,North,W02
+O0240,4/8/2025,Corporate,Central,W01
+O0241,11/10/2025,Small Business,West,W04
+O0242,9/23/2025,Small Business,North,W02
+O0243,8/24/2025,Corporate,East,W05
+O0244,12/21/2025,Small Business,South,W03
+O0245,12/27/2025,Small Business,North,W02
+O0246,10/21/2025,Corporate,East,W05
+O0247,2/10/2025,Corporate,South,W03
+O0248,10/15/2025,Retail,South,W03
+O0249,10/28/2025,Retail,North,W02
+O0250,4/26/2025,Retail,North,W02
+O0251,8/30/2025,Small Business,Central,W01
+O0252,12/1/2025,Corporate,West,W04
+O0253,11/27/2025,Retail,Central,W01
+O0254,3/31/2025,Retail,West,W04
+O0255,9/11/2025,Small Business,North,W02
+O0256,2/24/2025,Corporate,South,W03
+O0257,4/9/2025,Corporate,Central,W01
+O0258,4/6/2025,Small Business,Central,W01
+O0259,11/9/2025,Corporate,West,W04
+O0260,9/2/2025,Retail,South,W03
+O0261,5/1/2025,Corporate,West,W04
+O0262,12/1/2025,Small Business,South,W03
+O0263,6/7/2025,Corporate,North,W02
+O0264,4/24/2025,Retail,North,W02
+O0265,8/30/2025,Small Business,East,W05
+O0266,2/11/2025,Corporate,East,W05
+O0267,9/16/2025,Small Business,North,W02
+O0268,3/1/2025,Small Business,North,W02
+O0269,8/1/2025,Small Business,West,W04
+O0270,12/11/2025,Small Business,South,W03
+O0271,1/2/2025,Small Business,North,W02
+O0272,6/26/2025,Small Business,Central,W01
+O0273,8/30/2025,Corporate,Central,W01
+O0274,7/15/2025,Corporate,West,W04
+O0275,4/2/2025,Corporate,East,W05
+O0276,6/2/2025,Small Business,West,W04
+O0277,5/22/2025,Small Business,North,W02
+O0278,8/3/2025,Retail,East,W05
+O0279,1/18/2025,Small Business,West,W04
+O0280,1/23/2025,Corporate,West,W04
+O0281,9/15/2025,Retail,South,W03
+O0282,6/4/2025,Small Business,North,W02
+O0283,10/13/2025,Small Business,East,W05
+O0284,9/11/2025,Corporate,Central,W01
+O0285,7/12/2025,Small Business,North,W02
+O0286,7/31/2025,Small Business,West,W04
+O0287,6/19/2025,Corporate,Central,W01
+O0288,7/13/2025,Small Business,East,W05
+O0289,4/7/2025,Small Business,East,W05
+O0290,1/8/2025,Retail,North,W02
+O0291,5/5/2025,Small Business,East,W05
+O0292,6/14/2025,Corporate,South,W03
+O0293,8/27/2025,Small Business,Central,W01
+O0294,1/24/2025,Retail,East,W05
+O0295,10/24/2025,Corporate,West,W04
+O0296,10/19/2025,Corporate,North,W02
+O0297,9/9/2025,Retail,West,W04
+O0298,10/5/2025,Small Business,Central,W01
+O0299,12/9/2025,Retail,Central,W01
+O0300,4/22/2025,Corporate,East,W05
+O0301,12/4/2025,Retail,West,W04
+O0302,7/30/2025,Retail,Central,W01
+O0303,8/9/2025,Retail,North,W02
+O0304,5/4/2025,Small Business,North,W02
+O0305,7/27/2025,Small Business,West,W04
+O0306,2/11/2025,Retail,Central,W01
+O0307,2/12/2025,Corporate,West,W04
+O0308,4/19/2025,Corporate,East,W05
+O0309,10/16/2025,Retail,Central,W01
+O0310,2/9/2025,Retail,South,W03
+O0311,10/4/2025,Corporate,South,W03
+O0312,9/14/2025,Retail,South,W03
+O0313,2/8/2025,Small Business,South,W03
+O0314,7/2/2025,Corporate,East,W05
+O0315,2/7/2025,Corporate,Central,W01
+O0316,7/19/2025,Corporate,South,W03
+O0317,6/7/2025,Corporate,West,W04
+O0318,10/13/2025,Small Business,East,W05
+O0319,6/16/2025,Retail,West,W04
+O0320,5/5/2025,Small Business,East,W05
+O0321,5/18/2025,Corporate,South,W03
+O0322,2/9/2025,Corporate,South,W03
+O0323,11/12/2025,Corporate,North,W02
+O0324,1/4/2025,Corporate,West,W04
+O0325,3/11/2025,Corporate,South,W03
+O0326,6/13/2025,Small Business,South,W03
+O0327,2/28/2025,Retail,East,W05
+O0328,8/25/2025,Corporate,North,W02
+O0329,3/13/2025,Retail,South,W03
+O0330,8/18/2025,Corporate,East,W05
+O0331,7/4/2025,Small Business,East,W05
+O0332,12/3/2025,Retail,South,W03
+O0333,12/13/2025,Corporate,West,W04
+O0334,10/25/2025,Retail,East,W05
+O0335,3/19/2025,Retail,South,W03
+O0336,6/28/2025,Corporate,South,W03
+O0337,12/23/2025,Corporate,West,W04
+O0338,12/30/2025,Retail,Central,W01
+O0339,9/22/2025,Small Business,North,W02
+O0340,4/29/2025,Small Business,West,W04
+O0341,7/22/2025,Small Business,Central,W01
+O0342,1/3/2025,Retail,North,W02
+O0343,10/2/2025,Corporate,North,W02
+O0344,9/28/2025,Small Business,South,W03
+O0345,3/30/2025,Small Business,South,W03
+O0346,6/10/2025,Retail,Central,W01
+O0347,7/18/2025,Small Business,West,W04
+O0348,9/7/2025,Small Business,East,W05
+O0349,3/13/2025,Corporate,North,W02
+O0350,7/16/2025,Small Business,East,W05
+O0351,10/17/2025,Retail,Central,W01
+O0352,8/23/2025,Small Business,East,W05
+O0353,10/5/2025,Small Business,Central,W01
+O0354,1/17/2025,Corporate,West,W04
+O0355,4/18/2025,Small Business,East,W05
+O0356,11/12/2025,Retail,North,W02
+O0357,9/30/2025,Small Business,South,W03
+O0358,10/21/2025,Small Business,South,W03
+O0359,1/31/2025,Small Business,South,W03
+O0360,3/16/2025,Retail,South,W03
+O0361,8/20/2025,Small Business,Central,W01
+O0362,5/23/2025,Corporate,South,W03
+O0363,11/22/2025,Retail,South,W03
+O0364,10/8/2025,Retail,East,W05
+O0365,8/24/2025,Retail,Central,W01
+O0366,12/19/2025,Small Business,North,W02
+O0367,7/4/2025,Retail,South,W03
+O0368,11/17/2025,Small Business,South,W03
+O0369,2/18/2025,Retail,Central,W01
+O0370,1/5/2025,Retail,South,W03
+O0371,2/22/2025,Corporate,Central,W01
+O0372,12/13/2025,Retail,North,W02
+O0373,3/26/2025,Corporate,West,W04
+O0374,11/12/2025,Retail,West,W04
+O0375,3/13/2025,Small Business,Central,W01
+O0376,2/13/2025,Small Business,North,W02
+O0377,9/23/2025,Small Business,East,W05
+O0378,1/28/2025,Corporate,North,W02
+O0379,7/4/2025,Retail,South,W03
+O0380,8/30/2025,Retail,Central,W01
+O0381,4/21/2025,Retail,Central,W01
+O0382,7/25/2025,Small Business,Central,W01
+O0383,9/19/2025,Retail,North,W02
+O0384,2/3/2025,Small Business,South,W03
+O0385,8/21/2025,Small Business,East,W05
+O0386,12/3/2025,Retail,North,W02
+O0387,12/26/2025,Retail,Central,W01
+O0388,3/6/2025,Small Business,South,W03
+O0389,6/21/2025,Corporate,West,W04
+O0390,10/23/2025,Corporate,Central,W01
+O0391,5/11/2025,Small Business,Central,W01
+O0392,9/18/2025,Retail,Central,W01
+O0393,8/30/2025,Corporate,South,W03
+O0394,12/2/2025,Retail,West,W04
+O0395,2/9/2025,Corporate,East,W05
+O0396,1/27/2025,Retail,North,W02
+O0397,8/27/2025,Corporate,South,W03
+O0398,5/30/2025,Corporate,East,W05
+O0399,4/11/2025,Retail,East,W05
+O0400,4/30/2025,Corporate,East,W05
+O0401,12/3/2025,Small Business,West,W04
+O0402,1/31/2025,Small Business,North,W02
+O0403,12/25/2025,Corporate,South,W03
+O0404,9/16/2025,Small Business,North,W02
+O0405,5/14/2025,Corporate,South,W03
+O0406,3/11/2025,Retail,East,W05
+O0407,6/10/2025,Retail,West,W04
+O0408,3/3/2025,Retail,Central,W01
+O0409,3/17/2025,Small Business,Central,W01
+O0410,12/13/2025,Corporate,South,W03
+O0411,10/9/2025,Retail,North,W02
+O0412,7/25/2025,Small Business,South,W03
+O0413,5/13/2025,Retail,Central,W01
+O0414,8/16/2025,Retail,North,W02
+O0415,8/10/2025,Corporate,West,W04
+O0416,8/7/2025,Corporate,North,W02
+O0417,8/17/2025,Retail,North,W02
+O0418,10/9/2025,Retail,West,W04
+O0419,3/12/2025,Retail,West,W04
+O0420,7/15/2025,Corporate,South,W03
+O0421,1/14/2025,Small Business,South,W03
+O0422,8/30/2025,Corporate,East,W05
+O0423,5/4/2025,Small Business,South,W03
+O0424,10/22/2025,Corporate,West,W04
+O0425,12/24/2025,Small Business,South,W03
+O0426,6/30/2025,Small Business,East,W05
+O0427,6/8/2025,Corporate,North,W02
+O0428,4/30/2025,Retail,East,W05
+O0429,1/1/2025,Small Business,South,W03
+O0430,4/1/2025,Retail,South,W03
+O0431,12/27/2025,Retail,North,W02
+O0432,2/21/2025,Corporate,South,W03
+O0433,11/29/2025,Retail,South,W03
+O0434,12/19/2025,Retail,South,W03
+O0435,7/20/2025,Retail,East,W05
+O0436,11/24/2025,Retail,East,W05
+O0437,11/22/2025,Small Business,Central,W01
+O0438,2/4/2025,Corporate,South,W03
+O0439,1/25/2025,Corporate,West,W04
+O0440,2/21/2025,Small Business,West,W04
+O0441,5/31/2025,Corporate,Central,W01
+O0442,2/8/2025,Retail,East,W05
+O0443,12/1/2025,Small Business,North,W02
+O0444,10/11/2025,Corporate,East,W05
+O0445,10/9/2025,Retail,West,W04
+O0446,8/7/2025,Corporate,Central,W01
+O0447,3/1/2025,Corporate,South,W03
+O0448,4/5/2025,Corporate,South,W03
+O0449,5/15/2025,Corporate,North,W02
+O0450,12/8/2025,Retail,Central,W01
+O0451,2/1/2025,Small Business,West,W04
+O0452,6/3/2025,Corporate,Central,W01
+O0453,9/22/2025,Small Business,East,W05
+O0454,3/27/2025,Retail,North,W02
+O0455,8/11/2025,Small Business,North,W02
+O0456,2/4/2025,Corporate,Central,W01
+O0457,11/16/2025,Small Business,East,W05
+O0458,10/16/2025,Corporate,Central,W01
+O0459,10/20/2025,Corporate,East,W05
+O0460,7/26/2025,Small Business,North,W02
+O0461,9/1/2025,Corporate,South,W03
+O0462,6/9/2025,Corporate,South,W03
+O0463,3/10/2025,Small Business,South,W03
+O0464,2/15/2025,Corporate,North,W02
+O0465,9/6/2025,Corporate,East,W05
+O0466,2/3/2025,Small Business,South,W03
+O0467,4/13/2025,Retail,Central,W01
+O0468,7/4/2025,Corporate,North,W02
+O0469,12/15/2025,Retail,Central,W01
+O0470,10/10/2025,Corporate,South,W03
+O0471,12/19/2025,Corporate,Central,W01
+O0472,3/25/2025,Retail,East,W05
+O0473,5/18/2025,Small Business,West,W04
+O0474,1/5/2025,Retail,West,W04
+O0475,5/10/2025,Corporate,East,W05
+O0476,4/22/2025,Corporate,West,W04
+O0477,11/1/2025,Corporate,East,W05
+O0478,11/24/2025,Corporate,South,W03
+O0479,3/18/2025,Retail,East,W05
+O0480,7/26/2025,Small Business,South,W03
+O0481,6/1/2025,Corporate,South,W03
+O0482,4/24/2025,Small Business,East,W05
+O0483,4/3/2025,Retail,South,W03
+O0484,12/2/2025,Retail,Central,W01
+O0485,7/10/2025,Small Business,South,W03
+O0486,10/26/2025,Small Business,East,W05
+O0487,9/14/2025,Small Business,Central,W01
+O0488,7/29/2025,Corporate,East,W05
+O0489,2/11/2025,Corporate,West,W04
+O0490,8/20/2025,Retail,South,W03
+O0491,2/15/2025,Small Business,North,W02
+O0492,4/13/2025,Retail,South,W03
+O0493,1/3/2025,Retail,North,W02
+O0494,6/6/2025,Retail,North,W02
+O0495,8/22/2025,Small Business,East,W05
+O0496,7/3/2025,Retail,North,W02
+O0497,9/16/2025,Retail,North,W02
+O0498,5/11/2025,Small Business,East,W05
+O0499,12/5/2025,Small Business,Central,W01
+O0500,3/1/2025,Corporate,West,W04

@@ -1,0 +1,31 @@
+product_id,product_name,category,supplier_id,unit_cost,unit_price,reorder_level
+P001,Product 01,Electronics,S05,3251.22,4379.18,23
+P002,Product 02,Electronics,S07,3721.89,4537.24,20
+P003,Product 03,Electronics,S04,1210.39,1972.47,59
+P004,Product 04,Office Supplies,S08,2792.97,4339.04,15
+P005,Product 05,Office Supplies,S07,3830.22,5378.2,24
+P006,Product 06,Furniture,S02,1194.27,1499.58,21
+P007,Product 07,Furniture,S05,1891.05,3185.05,44
+P008,Product 08,Accessories,S02,2750.71,4211.95,55
+P009,Product 09,Furniture,S04,3149.82,5111.35,17
+P010,Product 10,Furniture,S02,3357.13,5751.4,21
+P011,Product 11,Accessories,S06,1993.61,2586.89,37
+P012,Product 12,Furniture,S02,1166.11,1825.52,25
+P013,Product 13,Office Supplies,S03,2740.58,4048.81,32
+P014,Product 14,Office Supplies,S06,4949.19,8441.89,18
+P015,Product 15,Electronics,S06,1260.88,1816.55,19
+P016,Product 16,Furniture,S04,1173.27,1869.33,40
+P017,Product 17,Accessories,S03,4440.71,6034.61,30
+P018,Product 18,Furniture,S07,3763.2,6543.05,40
+P019,Product 19,Office Supplies,S08,1905.68,2390.76,18
+P020,Product 20,Office Supplies,S03,4326.35,7247.71,42
+P021,Product 21,Accessories,S07,3042.58,4738.92,44
+P022,Product 22,Electronics,S02,2716.2,4370.44,49
+P023,Product 23,Furniture,S02,3791.76,5217.84,25
+P024,Product 24,Furniture,S03,2350.56,3536.67,21
+P025,Product 25,Furniture,S04,4372.02,5647.35,25
+P026,Product 26,Electronics,S06,2765.99,4130.08,22
+P027,Product 27,Furniture,S04,4656.13,5749.18,51
+P028,Product 28,Electronics,S08,4742.7,8013.33,49
+P029,Product 29,Office Supplies,S08,3864.3,6832.5,25
+P030,Product 30,Accessories,S04,1435.52,2522.71,59

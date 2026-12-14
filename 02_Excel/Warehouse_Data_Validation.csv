@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,city,region
+W01,Central Warehouse,Indore,Central
+W02,North Hub,Delhi,North
+W03,South Hub,Bengaluru,South
+W04,West Hub,Mumbai,West
+W05,East Hub,Kolkata,East
