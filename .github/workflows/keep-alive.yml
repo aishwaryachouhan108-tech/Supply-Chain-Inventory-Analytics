@@ -11,6 +11,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping Streamlit App
-        run: |
-          curl -sS -o /dev/null -w "HTTP Status: %{http_code}\n" --max-time 6 0 \
-          "https://supply-chain-inventory-analytics-zwgrld83q6gq5hkxkpwjak.streamlit.app/"
+      run: |
+       curl -sS -o /dev/null -D - --max-time 60 \
+       "https://supply-chain-inventory-analytics-zwgrld83q6gq5hkxkpwjak.streamlit.app/"
