@@ -1,4 +1,5 @@
 
+
 name: Keep Streamlit App Active
 
 on:
@@ -11,6 +12,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping Streamlit App
-      run: |
-       curl -sS -o /dev/null -D - --max-time 60 \
-       "https://supply-chain-inventory-analytics-zwgrld83q6gq5hkxkpwjak.streamlit.app/"
+        run: |
+          curl -sS -o /dev/null -D - --max-time 60 \
+            "https://supply-chain-inventory-analytics-zwgrld83q6gq5hkxkpwjak.streamlit.app/"
