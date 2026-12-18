@@ -1,3 +1,4 @@
+
 name: Keep Streamlit App Active
 
 on:
@@ -11,6 +12,5 @@ jobs:
     steps:
       - name: Ping Streamlit App
         run: |
-                 run: |
-                 curl -sS -o /dev/null -D - --max-time 60 \
-                 "https://supply-chain-inventory-analytics-zwgrld83q6gq5hkxkpwjak.streamlit.app/_stcore/health"
+          curl -sS -o /dev/null -D - --max-time 60 \
+            "https://supply-chain-inventory-analytics-zwgrld83q6gq5hkxkpwjak.streamlit.app/_stcore/health"
